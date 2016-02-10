@@ -31,6 +31,10 @@ fmt.Printf("Panorama Connection: %t\n", pa.Panorama)
 addrs, _ := pa.Addresses()
 
 for _, a := range addrs.Addresses {
-    fmt.Println(
+    fmt.Println(a.Name)
+    fmt.Println(a.IPAddress)
+    fmt.Println(a.IPRange)
+    fmt.Println(a.FQDN)
+    fmt.Println(a.Description)
 }
 ```
