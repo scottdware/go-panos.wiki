@@ -9,10 +9,28 @@ if err != nil {
 }
 ```
 
-### Address Examples
-
-* Retrieve a list of all address objects:
+Once you are connected, some basic information about the firewall/session is established. You can view it like so:
 
 ```Go
+fmt.Printf("Host: %s\n", pa.Host)
+fmt.Printf("Key: %s\n", pa.Key)
+fmt.Printf("URI: %s\n", pa.URI)
+fmt.Printf("Platform: %s\n", pa.Platform)
+fmt.Printf("Model: %s\n", pa.Model)
+fmt.Printf("Serial: %s\n", pa.Serial)
+fmt.Printf("Software Version: %s\n", pa.SoftwareVersion)
+fmt.Printf("Device Type: %s\n", pa.DeviceType)
+fmt.Printf("Panorama Connection: %t\n", pa.Panorama)
+```
 
+### Address Examples
+
+* Retrieve a list of all address objects, and iterate through them:
+
+```Go
+addrs, _ := pa.Addresses()
+
+for _, a := range addrs.Addresses {
+    fmt.Println(
+}
 ```
