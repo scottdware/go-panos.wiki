@@ -1,5 +1,3 @@
-## Examples
-
 This page will show you various examples on how to use go-panos. First, you'll need to establish a connection to a Palo Alto firewall or Panorama:
 
 ```Go
