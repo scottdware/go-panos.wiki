@@ -39,7 +39,9 @@ for _, a := range addrs.Addresses {
 }
 ```
 
-The same can be accomplished for listing address groups. Members are a `[]string`, so to iterate over them we just do another loop:
+* Retrieve a list of all address groups.
+
+> Note: Members are in a string slice (`[]string`), so to iterate over them you can just do another loop.
 
 ```Go
 addrGroups, _ := pa.AddressGroups()
