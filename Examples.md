@@ -38,3 +38,18 @@ for _, a := range addrs.Addresses {
     fmt.Println(a.Description)
 }
 ```
+
+The same can be accomplished for listing address groups. Members are a `[]string`, so to iterate over them we just do another loop:
+
+```Go
+addrGroups, _ := pa.AddressGroups()
+
+for _, ag := range addrGroups.Groups {
+    fmt.Println(ag.Name, ag.Type, ag.DynamicFilter, ag.Description)
+    for _, m := range ag.Members {
+        fmt.Println(m)
+    }
+}
+```
+
+### Service Examples
