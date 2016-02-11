@@ -23,7 +23,7 @@ fmt.Printf("Device Type: %s\n", pa.DeviceType)
 fmt.Printf("Panorama Connection: %t\n", pa.Panorama)
 ```
 
-### Address Examples
+### Addresses
 
 * List all address objects:
 
@@ -63,7 +63,7 @@ pa.CreateAddress("fqdn-object", "fqdn", "sdubs.org", "My personal website")
 pa.CreateAddress("Apple-subnet", "ip", "17.0.0.0/8", "")
 ```
 
-### Service Examples
+### Services
 
 Similar to working with address objects, service objects follow the same pattern:
 
@@ -90,5 +90,19 @@ for _, sg := range svcGroups.Groups {
     for _, m := range sg.Members {
         fmt.Println(m)
     }
+}
+```
+
+### Tags
+
+* List all tags:
+
+```Go
+tags, _ := pa.Tags()
+
+for _, t := range tags.Tags{
+    fmt.Println(t.Name)
+    fmt.Println(t.Color)
+    fmt.Println(t.Comments)
 }
 ```
