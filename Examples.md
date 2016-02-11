@@ -25,7 +25,7 @@ fmt.Printf("Panorama Connection: %t\n", pa.Panorama)
 
 ### Address Examples
 
-* Retrieve a list of all address objects, and iterate through them:
+* List all address objects:
 
 ```Go
 addrs, _ := pa.Addresses()
@@ -39,7 +39,7 @@ for _, a := range addrs.Addresses {
 }
 ```
 
-* Retrieve a list of all address groups.
+* List all address groups:
 
 > Note: Members are in a string slice (`[]string`), so to iterate over them you can just do another loop.
 
@@ -54,7 +54,7 @@ for _, ag := range addrGroups.Groups {
 }
 ```
 
-* Create an address object:
+* Create address objects:
 
 > Note: The second parameter is the address type. It can be one of `ip`, `range` or `fqdn`.
 
@@ -64,3 +64,31 @@ pa.CreateAddress("Apple-subnet", "ip", "17.0.0.0/8", "")
 ```
 
 ### Service Examples
+
+Similar to working with address objects, service objects follow the same pattern:
+
+* List all service objects:
+
+```Go
+svcs, _ := pa.Services()
+
+for _, s := range svcs.Services {
+    fmt.Println(s.Name)
+    fmt.Println(s.TCPPort)
+    fmt.Println(s.UDPPort)
+    fmt.Println(s.Description)
+}
+```
+
+* List all service groups:
+
+```Go
+svcGroups, _ := pa.ServiceGroups()
+
+for _, sg := range svcGroups.Groups {
+    fmt.Println(sg.Name, sg.Description)
+    for _, m := range sg.Members {
+        fmt.Println(m)
+    }
+}
+```
