@@ -54,4 +54,13 @@ for _, ag := range addrGroups.Groups {
 }
 ```
 
+* Create an address object:
+
+> Note: The second parameter is the address type. It can be one of `ip`, `range` or `fqdn`.
+
+```Go
+pa.CreateAddress("fqdn-object", "fqdn", "sdubs.org", "My personal website")
+pa.CreateAddress("Apple-subnet", "ip", "17.0.0.0/8", "")
+```
+
 ### Service Examples
