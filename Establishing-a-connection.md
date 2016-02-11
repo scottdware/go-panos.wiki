@@ -1,4 +1,4 @@
-This page will show you various examples on how to use go-panos. For complete package documentation on all functions, structs, etc....please visit the official [GoDoc page](https://godoc.org/github.com/scottdware/go-panos).
+> Note: For complete package documentation on all functions, structs, etc....please visit the official [GoDoc page](https://godoc.org/github.com/scottdware/go-panos).
 
 First, you'll need to establish a connection to a Palo Alto firewall or Panorama:
 
