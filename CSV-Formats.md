@@ -6,4 +6,6 @@ The following CSV format must be used when creating objects via CSV import:
 ### Modifying Objects
 The following CSV format must be used when modifying objects via CSV import:
 
-`grouptype,action,object name,group name,device-group`
+`type,action,object name,group name,device-group`
+
+`type` must be either **address** or **service**.
